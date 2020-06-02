@@ -7,4 +7,4 @@
 
 1. Install-Module -Name MicrosoftPowerBIMgmt
 2. Login-PowerBI
-3. Get-PowerBIAccesToken -AsString
+3. Get-PowerBIAccessToken -AsString
