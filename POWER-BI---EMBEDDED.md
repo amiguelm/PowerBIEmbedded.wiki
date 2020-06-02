@@ -11,10 +11,15 @@
 **URL EMBEDDED2-02.06.2020:** https://app.powerbi.com/reportEmbed?reportId=5663d5f3-7909-4f82-943f-3081b9173eef
 
 **PBI_CLIENT_ID:** 278f6c43-2a3a-41db-9306-2786d7d8b78e
+
 **PBI_GROUP_ID:** 83c74109-8aba-4c54-97ac-b9f14e73b808
+
 **PBI_REPORT_ID:** 5663d5f3-7909-4f82-943f-3081b9173eef
+
 **PBI_TENANT_ID:** 4c2fed20-ac3a-4ccc-87ec-550c4b388abc
+
 **PBIE_USERNAME:** amallqui@energycloud.tv
+
 **PBIE_PASSWORD:** xxxxxxx
 
 **TOKEN:**
